@@ -1,2 +1,2 @@
-# most-discriminating-hypr-rice
+# most-discriminating-dotfiles
 my hyprland rice
