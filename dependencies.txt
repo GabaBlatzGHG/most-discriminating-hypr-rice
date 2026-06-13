@@ -1,3 +1,5 @@
+# Here's the stuff you first need
+
 # Hypr-preinstall dependency list (Arch Linux / pacman)
 
 ## Required packages (official repos)
